@@ -1,0 +1,44 @@
+.featureCard {
+  display: grid;
+  /* flex-direction: row; */
+  /* justify-content: center; */
+  align-items: center;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.features {
+  display: flex;
+  flex-direction: column;
+
+  height: 50%;
+  /* flex-wrap:wrap; */
+  width: 100%;
+}
+
+
+
+body.active .rightbutton div{
+  background-image: url('../../assets/lightSvg/Group\ 14.svg') !important;
+}
+
+body.active .loadButton{
+  background-image: url('../../assets/lightSvg/Group\ 14.svg') !important;
+}
+
+@media screen and (max-width:991px) {
+  .featureCard{
+    grid-template-columns: 1fr;
+  }
+  .loadButton{
+    width: 100% !important;
+    font-size: 0.7rem;
+  }
+  .carousel{
+    background-image: none !important;
+    padding-right: 0 !important;
+    padding-left: 0 !important;
+  }
+  body.active .carouselBorders{
+    background-image: none !important;
+  }
+}

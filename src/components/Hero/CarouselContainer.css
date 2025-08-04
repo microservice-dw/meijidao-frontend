@@ -1,0 +1,12 @@
+@media only screen and (min-width: 1900px) {
+  #carouselContainer {
+    width: 1744px;
+    padding: 30px;
+  }
+}
+
+@media only screen and (min-width: 1400px) {
+  #carouselContainer {
+    width: 1270px;
+  }
+}

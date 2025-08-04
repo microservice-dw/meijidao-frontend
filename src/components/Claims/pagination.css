@@ -1,0 +1,9 @@
+button.paginationBtn {
+  margin: 0 1rem;
+}
+
+@media (max-width: 550px) {
+  button.paginationBtn {
+    margin: 0 .5rem;
+  }
+}
